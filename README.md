@@ -1,14 +1,3 @@
----
-title: Shakespeare GPT
-emoji: 🎭
-colorFrom: blue
-colorTo: purple
-sdk: gradio
-sdk_version: 4.44.1
-app_file: app.py
-pinned: false
----
-
 # Shakespeare GPT 🎭
 
 A character-level GPT model trained from scratch on Shakespeare's works, implemented using PyTorch and served via Gradio.
@@ -231,4 +220,5 @@ This project is for educational purposes.
 ---
 
 **Enjoy generating Shakespearean text! 🎭**
+
 
